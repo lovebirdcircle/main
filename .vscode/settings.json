@@ -1,12 +1,12 @@
 {
-    "git.allowEmptyCommits": true,
-    "git.confirmEmptyCommits": false,
+    "git.allowEmptyCommits": false,
+    "git.confirmEmptyCommits": true,
     "git.enableSmartCommit": true,
-    "git.smartCommitChanges": "all",
+    "git.smartCommitChanges": "tracked",
     "git.postCommitCommand": "none",
     "git.verboseCommit": false,
     "git.inputValidation": false,
-    "git.promptToSaveFilesBeforeCommit": "never",
+    "git.promptToSaveFilesBeforeCommit": "always",
     "git.useEditorAsCommitInput": false,
     "git.alwaysShowStagedChangesResourceGroup": false
 }

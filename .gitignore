@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+._*
+
+# Claude Code session data and worktrees
+.claude/
+
+# Local editor overrides
+.vscode/settings.local.json
+
+# Contacts exports — personal data, must never reach a public repo
+*.csv
+contacts_export.csv
+numbers.csv
